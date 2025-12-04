@@ -22,14 +22,14 @@ env:
   NG_USE_REGION_PER_LOCALE: 'false'
   #
   # Default language
-  NG_LOCALE_LANGUAGE: 'en'
+  NG_LOCALE_LANGUAGE: 'es'
   # Default language direction (Possible values: 'ltr' or 'rtl')
   NG_LOCALE_DIR: 'ltr'
   # Available language options (Comma-separated list like: '<language-code>:<language-name>,ar:العربية,en:English,*:Other...')
   # To disable the language-switcher on the main-page, or when using `NG_USE_REGION_PER_LOCALE=true`, set this to: ''
-  NG_LOCALE_ALTERNATIVES: 'ar:العربية, en:English, es:Español, fr:Français, *:Other...'
+  NG_LOCALE_ALTERNATIVES: 'en:English, es:Español, *:Other...'
   # An (optional) explanation below the list of available language options (i.e "* Using Google Translate")
-  NG_LOCALE_ALTERNATIVES_EXPLANATION: '* Translations via Google Translate'
+  NG_LOCALE_ALTERNATIVES_EXPLANATION: '* Traducido por Traductor de Google'
   #
   #
   # For demo-purpose only: A highly visible label to show instance name/version
@@ -66,18 +66,18 @@ env:
   #
   # An (optional) footer at the bottom of the screen, can be overwritten on sub-pages per-region by each region's sheet.
   TXT_MAIN_FOOTER: >-
-    **Helpful Information**  \n
+    **Información Relevante**  \n
     \n
   #
   # Contents of the 'error-page'
   #
-  TXT_ERROR_HEADER: 'Data Unavailable'
+  TXT_ERROR_HEADER: 'Información Inaccesible'
   # This Sentence will be followd by a link to the "Contact-URL" set below
-  TXT_ERROR_MESSAGE: 'Reach out to us at: '
+  TXT_ERROR_MESSAGE: 'Contactanos: '
   # Provide a URL that has contact-information on it, or a `mailto:contact@example.org`-URL
   TXT_ERROR_CONTACT_URL: 'https://github.com/${{ github.repository }}'
   # Call to action on a link that will reload the current page
-  TXT_ERROR_RETRY: 'Try again?'
+  TXT_ERROR_RETRY: 'Intentar de nuevo?'
   #
   # ###########################################################################
   # REGIONS/SHEETS:
@@ -95,10 +95,10 @@ env:
     info
   # The readable label(s) on the link to the region-page
   REGIONS_LABELS: >-
-    Information
+    Información
   # The ID of the Google Sheet(s) that contains the content for the region
   REGIONS_SHEET_IDS: >-
-    xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+    1hNs41KG4BNpwcCw9OzmfORLZWCIdNTpc
 
 # #############################################################################
 #
