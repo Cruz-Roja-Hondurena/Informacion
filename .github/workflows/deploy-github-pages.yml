@@ -95,10 +95,10 @@ env:
     info
   # The readable label(s) on the link to the region-page
   REGIONS_LABELS: >-
-    Information
+    Información
   # The ID of the Google Sheet(s) that contains the content for the region
   REGIONS_SHEET_IDS: >-
-    1hNs41KG4BNpwcCw9OzmfORLZWCIdNTpc
+    1yePvW0YdIer0uxFV4ePhYMZKDftWcPdoWsid2j99mGs
 
 # #############################################################################
 #
